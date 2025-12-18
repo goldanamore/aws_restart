@@ -1,0 +1,8 @@
+If the user has not guessed the correct number:
+    Ask the user for a guess
+    If the guess is correct:
+        Tell the user they win
+        Stop the loop
+    Else:
+        Tell the user the guess is wrong
+        Repeat the loop
